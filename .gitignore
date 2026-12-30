@@ -1,0 +1,12 @@
+# macOS metadata
+.DS_Store
+
+# Generated builds and release archives
+build/
+dist/
+
+# Local IDE and editor files
+.build/
+.swiftpm/
+.vscode/
+.idea/
